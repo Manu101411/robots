@@ -1,0 +1,25 @@
+h1 {
+  color: #193551;
+}
+h2 {
+  color: #91AEC4;
+}
+h3 {
+  color: #004B5C;
+}
+
+img {
+  border: 3px dotted #468FAF;
+  border-radius: 10px;
+  padding: 4px;
+}
+
+/* Bullets de listas en color celeste */
+ul li::marker {
+  color: #a1c9e3;
+}
+
+/* Bullets de listas anidadas (nivel 2) en otro color */
+ol li::marker {
+  color: #a1c9e3;
+}
